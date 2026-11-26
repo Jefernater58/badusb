@@ -1,3 +1,3 @@
 import subprocess
 
-subprocess.call("echo \"hello\" > ~/test.txt")
+subprocess.call("touch ~/test.txt")
