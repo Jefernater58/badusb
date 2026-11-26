@@ -1,3 +1,3 @@
-import os
+import subprocess
 
-os.mkdir("~/Desktop/hello")
+subprocess.call("echo \"hello\" > ~/test.txt")
