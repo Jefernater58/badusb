@@ -1,3 +1,3 @@
 import subprocess
 
-subprocess.call("touch", "~/test.txt")
+subprocess.run(["touch", "~/test.txt"])
